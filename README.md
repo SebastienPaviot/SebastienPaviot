@@ -16,3 +16,7 @@ Je fais des expériences dans le navigateur : vidéo, son, 3D et IA, de préfér
 - [webrtc_record](https://github.com/SebastienPaviot/webrtc_record) : diffusion vidéo entre pairs et enregistrement avec WebRTC.
 - [twd](https://github.com/SebastienPaviot/twd) : génère une image à partir d'un modèle HTML.
 - [Imagegen](https://github.com/SebastienPaviot/Imagegen) : notebook Colab pour lancer Gemma 2 9B.
+
+### Articles
+
+J'écris sur mes projets sur Medium : [tous mes articles](https://medium.com/@paviot.sebastien).
