@@ -1,22 +1,24 @@
-## Bonjour 👋
+## Hi there 👋
 
-Je fais des expériences dans le navigateur : vidéo, son, 3D et IA, de préférence sans serveur et sans dépendance.
+I build experiments in the browser: video, audio, 3D and AI, ideally with no server and no dependencies.
 
-### Projets à essayer
+### Featured
 
-| Projet | Description |
+| Project | What it does |
 |---|---|
-| [MyAIAvatar](https://github.com/SebastienPaviot/MyAIAvatar) | Un avatar 3D animé à partir d'un scan du visage par webcam, entièrement sur l'ordinateur. [Essayer](https://sebastienpaviot.github.io/MyAIAvatar/) |
-| [music](https://github.com/SebastienPaviot/music) | Séquenceur 8 pistes entièrement synthétisé, dans une page web. [Essayer](https://sebastienpaviot.github.io/music/) |
-| [games](https://github.com/SebastienPaviot/games) | Petits jeux web : échecs, 5 secondes. [Jouer](https://sebastienpaviot.github.io/games/) |
-| [tools](https://github.com/SebastienPaviot/tools) | Petits outils pour tester caméras, micros et périphériques du navigateur. [Ouvrir](https://sebastienpaviot.github.io/tools/) |
+| [MCP Browser Bridge](https://github.com/SebastienPaviot/MCPBrowser) | Lets any MCP client (Claude, etc.) drive your real Chrome like a human: click, type, upload, screenshots, DOM, console & network. [Read the story](https://medium.com/@paviot.sebastien/i-gave-my-ai-the-keys-to-my-real-chrome-browser-cda045597b7b) |
+| [My AI Avatar](https://github.com/SebastienPaviot/MyAIAvatar) | An animated 3D avatar from a webcam face scan, computed entirely on your device. [Try it](https://sebastienpaviot.github.io/MyAIAvatar/) |
+| [music](https://github.com/SebastienPaviot/music) | An 8-track sequencer where every sound is synthesized in the page. [Try it](https://sebastienpaviot.github.io/music/) |
+| [games](https://github.com/SebastienPaviot/games) | Small browser games: chess and the 5-second party game. [Play](https://sebastienpaviot.github.io/games/) |
+| [tools](https://github.com/SebastienPaviot/tools) | Camera and microphone testers, on-device AI demos (WebLLM, Transformers.js, CartoonGAN). [Open](https://sebastienpaviot.github.io/tools/) |
 
-### Autres projets
+### Other projects
 
-- [webrtc_record](https://github.com/SebastienPaviot/webrtc_record) : diffusion vidéo entre pairs et enregistrement avec WebRTC.
-- [twd](https://github.com/SebastienPaviot/twd) : génère une image à partir d'un modèle HTML.
-- [Imagegen](https://github.com/SebastienPaviot/Imagegen) : notebook Colab pour lancer Gemma 2 9B.
+- [webrtc_record](https://github.com/SebastienPaviot/webrtc_record): peer-to-peer WebRTC video call with in-browser recording.
+- [twd](https://github.com/SebastienPaviot/twd): render an HTML template to a PNG image from Node.js.
+- [Smart Cam for Social Networks](https://github.com/SebastienPaviot/Smart-Cam-for-Social-Networks): record with the front and back cameras at once.
+- [Imagegen](https://github.com/SebastienPaviot/Imagegen): ready-to-run Colab notebook for Gemma 2 9B.
 
-### Articles
+### Writing
 
-J'écris sur mes projets sur Medium : [tous mes articles](https://medium.com/@paviot.sebastien).
+I write about my projects on Medium: [medium.com/@paviot.sebastien](https://medium.com/@paviot.sebastien).
