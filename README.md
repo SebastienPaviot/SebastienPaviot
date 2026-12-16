@@ -8,6 +8,8 @@ On the side, I build things in the browser to see what AI and the web can actual
 
 **[MCP Browser Bridge](https://github.com/SebastienPaviot/MCPBrowser)**: lets any MCP client (Claude Code, Claude Desktop, Cursor...) drive your real Chrome like a human, with your own sessions: navigate, click, type, upload, annotated screenshots, DOM, console and network. A Chrome extension plus a small Node server. [Read the story](https://medium.com/@paviot.sebastien/i-gave-my-ai-the-keys-to-my-real-chrome-browser-cda045597b7b)
 
+<a href="https://github.com/SebastienPaviot/MCPBrowser"><img src="docs/mcp-browser-demo.gif" alt="An AI searching DuckDuckGo in my real Chrome through MCP Browser Bridge" width="640"></a>
+
 **[My AI Avatar](https://github.com/SebastienPaviot/MyAIAvatar)**: turns a webcam face scan into an animated 3D avatar, computed entirely on your device, with export to .glb or PNG. [Try it](https://sebastienpaviot.github.io/MyAIAvatar/)
 
 <a href="https://sebastienpaviot.github.io/MyAIAvatar/"><img src="https://raw.githubusercontent.com/SebastienPaviot/MyAIAvatar/HEAD/docs/demo.gif" alt="My AI Avatar demo" width="420"></a>
