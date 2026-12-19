@@ -27,4 +27,4 @@ On the side, I build things in the browser to see what AI and the web can actual
 
 ### Writing and contact
 
-I write about what I learn building these on Medium: [medium.com/@paviot.sebastien](https://medium.com/@paviot.sebastien). You can also find me on [LinkedIn](https://www.linkedin.com/in/sebastien-paviot-6a522a3).
+I write about what I learn building these on Medium: [medium.com/@paviot.sebastien](https://medium.com/@paviot.sebastien). You can also find me on [LinkedIn](https://www.linkedin.com/in/sebastien-paviot-6a522a3) and on my homepage: [sebastienpaviot.github.io](https://sebastienpaviot.github.io/).
