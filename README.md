@@ -2,7 +2,7 @@
 
 Head of Product, formerly a software architect and developer. My specialty is volume and performance: systems that have to stay fast and reliable as data, traffic and load keep growing.
 
-On the side, I build things in the browser to see what AI and the web can actually do, ideally with no server and no dependencies.
+**I'm passionate about AI.** On the side, I build things with it, mostly in the browser: an AI that drives my real Chrome, a 3D avatar computed on your device, a music app an AI can control. Ideally with no server and no dependencies.
 
 ### Featured
 
