@@ -25,6 +25,6 @@ On the side, I build things in the browser to see what AI and the web can actual
 | [Smart Cam for Social Networks](https://github.com/SebastienPaviot/Smart-Cam-for-Social-Networks) | Record with the front and back cameras of your phone at the same time. |
 | [twd](https://github.com/SebastienPaviot/twd) | Render an HTML/CSS template to a PNG image from Node.js. |
 
-### Writing
+### Writing and contact
 
-I write about what I learn building these on Medium: [medium.com/@paviot.sebastien](https://medium.com/@paviot.sebastien).
+I write about what I learn building these on Medium: [medium.com/@paviot.sebastien](https://medium.com/@paviot.sebastien). You can also find me on [LinkedIn](https://www.linkedin.com/in/sebastien-paviot-6a522a3).
